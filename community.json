@@ -732,6 +732,17 @@
     "subcategory": "dev"
   },
   {
+    "id": "dsh-codex-memory",
+    "name": "Codex 记忆",
+    "nameEn": "Codex Memory",
+    "author": "xiaofang1998",
+    "description": "在dsh实现codex的记忆机制：自动从对话中提炼长期偏好、事实与项目约定，经过两阶段整理后把确认的内容注入后续对话；也可用 memory_* 工具显式增删改查。支持项目/用户隔离、版本校验、逐次写入审批、原子持久化和损坏时失败关闭。自动提取使用你配置的 DSH 模型；记忆保存在本地未加密 JSON，删除不会清理 DSH 会话日志。零运行时依赖，非官方社区插件。",
+    "descriptionEn": "Codex-style persistent memory for DSH: DSH quietly extracts durable preferences, facts and project conventions from conversations, consolidates them in two stages and injects confirmed notes into later sessions. Explicit memory_* tools add, search, update and delete notes with project/user scopes, optimistic version checks and per-write approval, atomic persistence and fail-closed corruption handling. Automatic extraction uses your configured DSH model route; notes live in a local unencrypted JSON store, and deletion does not remove DSH session logs. Zero runtime dependencies. Unofficial community plugin.",
+    "repo": "https://github.com/xiaofang1998/dsh-codex-memory",
+    "category": "knowledge",
+    "subcategory": "memory"
+  },
+  {
     "id": "dsh-codex-style",
     "name": "Codex Style 外观工作室",
     "nameEn": "Codex Style Appearance Studio",

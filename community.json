@@ -3356,6 +3356,17 @@
     "subcategory": "api"
   },
   {
+    "id": "dsh-streamer-mode",
+    "name": "主播模式",
+    "nameEn": "Streamer mode",
+    "author": "xiaofang1998",
+    "description": "在 DSH 界面右下角提供「主播模式」面板与只读观众窗口，用于直播或会议中共享会话画面。默认隐藏左右栏、标题、草稿、图片和附件、思考与工具日志，并替换常见敏感字段（邮箱、手机、IP、网址、本机路径、令牌等）；自己已发出的提问与代码默认可见。支持定格、遮罩、观众窗口打开期间系统级 Ctrl+Shift+B 遮屏、0/2/5 秒延迟、字号与比例、指针聚光灯、本地画笔、开播检查和自定义场景。观众窗的隐藏与绘制只改显示副本，不改原会话；额外屏蔽词与临时隐藏只存在内存，预设和场景保存在浏览器本地存储。桌面版同步右侧网页时使用每 250 毫秒的可见网页截图，其中文字不会自动脱敏；不复制外部预览、原生菜单、视频、画布和弹层，规则不识别图片内文字，也可能漏掉未完整输出的值，共享前请先检查观众窗口。仅支持 Windows x64 与 DSH Desktop，需要 Microsoft Edge WebView2 Runtime；真实 DSH Desktop、OBS 与会议软件尚未验收。",
+    "descriptionEn": "Adds a Streamer mode panel at the lower right of DSH and a read-only viewer window for sharing a session during a stream or meeting. By default it hides sidebars, titles, drafts, images and attachments, reasoning and tool logs, and replaces common sensitive fields such as emails, phone numbers, IPs, URLs, local paths and tokens; your own sent questions and code remain visible by default. Includes freeze, a mask, a system-wide Ctrl+Shift+B blackout while the viewer window is open, 0/2/5-second delay protection, viewer font size and aspect ratio, pointer spotlight, local annotation, a pre-stream check and custom scenes. Hiding and drawing change only the displayed copy, not the original session. Extra blocked words and temporary hides stay in memory; presets and scenes are kept in browser local storage. On desktop, syncing the right-side web page sends screenshots of the visible page every 250 ms whose text is not automatically redacted; external previews, native menus, videos, canvases and popovers are not copied, rules cannot read text inside images and may miss values that were not fully emitted. Check the viewer window before sharing. Windows x64 with DSH Desktop and Microsoft Edge WebView2 Runtime only; real DSH Desktop, OBS and meeting apps have not yet been accepted.",
+    "repo": "https://github.com/xiaofang1998/dsh-streamer-mode",
+    "category": "ui",
+    "subcategory": "panel"
+  },
+  {
     "id": "dsh-streamfold",
     "name": "流式折叠",
     "nameEn": "Stream Fold",

@@ -458,6 +458,17 @@
     "subcategory": "policy"
   },
   {
+    "id": "dsh-automation-run-settings",
+    "name": "自动化运行设置",
+    "nameEn": "Automation run settings",
+    "author": "xiaofang1998",
+    "description": "在侧栏提供「自动化运行设置」面板和工具，让定时任务拥有自己的模型、思考强度、访问模式、Agent 预设与会话方式。首次接管或更改运行参数会创建任务专用会话，后续不继承旧对话；reuse 保留任务会话，fresh 在 DSH 写入投递回执且任务空闲后切换。设置保存在 $DSH_HOME/automation-run-settings.json，草稿仅在页面内存中，完整重载会清空；清除设置恢复首次接管时记录的原目标，停用会停止会话轮换。需要提升访问权限时请在界面操作。",
+    "descriptionEn": "Adds an Automation run settings sidebar panel and tools that give a scheduled task its own model, reasoning effort, access mode, agent preset and session mode. The first takeover or a change of run settings creates a task-owned conversation that does not inherit old chat content; reuse keeps the task conversation, while fresh switches after DSH writes the delivery receipt and the task is idle. Settings are stored in $DSH_HOME/automation-run-settings.json; drafts live only in page memory and clear on a full reload. Clearing settings restores the original target recorded at first takeover, and disabling the plugin stops session rotation. Access escalation must be done in the UI.",
+    "repo": "https://github.com/xiaofang1998/dsh-automation-run-settings",
+    "category": "ui",
+    "subcategory": "panel"
+  },
+  {
     "id": "dsh-bankrec",
     "name": "银行对账",
     "nameEn": "Bank Reconciliation",
